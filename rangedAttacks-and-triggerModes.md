@@ -1,7 +1,8 @@
 # `rangedAttacks` and `triggerModes`
 ### How you shoot
 In Cyberpunk2077 all firearms have potential access to 2 different fire modes, here called `triggerModes`. 
-They are defined in an array of that name and one is specified as the `primaryTriggerMode`, while the other as the `secondaryTriggerMode`. ```
+They are defined in an array of that name and one is specified as the `primaryTriggerMode`, while the other as the `secondaryTriggerMode`. 
+```
   triggerModes: [ TriggerMode.FullAuto, TriggerMode.SemiAuto]
   primaryTriggerMode: TriggerMode.FullAuto
   secondaryTriggerMode: TriggerMode.SemiAuto 
@@ -12,7 +13,8 @@ The game enforces a switch between the two modes depending on the player's aimin
 ### What you shoot
 The projectile that is gonna be fired from the gun is defined through the `rangedAttacks` field.
 What gets specified there is a single `RangedAttackPackage` which, in turn, contains a tree of possible attacks going down to the specific bullet used and its effects.
-For the purposes of this framework, we'll focus on the `RangedAttack` layer, that contains the references to the different attacks to do in msot cases: ```
+For the purposes of this framework, we'll focus on the `RangedAttack` layer, that contains the references to the different attacks to do in msot cases: 
+```
   $type: RangedAttack
   playerAttack: Attacks.Bullet_GameEffect
   playerTimeDilated: Attacks.Bullet_GameEffect
