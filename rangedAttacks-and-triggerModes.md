@@ -9,6 +9,7 @@ They are defined in an array of that name and one is specified as the `primaryTr
   secondaryTriggerMode: TriggerMode.SemiAuto 
 ```
 Most weapons only use the primary, all Tech weapons use a secondary to allow charging the shot.
+
 The game enforces a switch between the two modes depending on the player's aiming state: `primaryTriggerMode` is the way you shoot while not aiming, `secondaryTriggerMode` is the way you shoot while aiming (if defined).
 
 ## > What you shoot
