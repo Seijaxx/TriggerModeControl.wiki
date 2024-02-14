@@ -20,8 +20,8 @@ For the purposes of this framework, we'll focus on the `RangedAttack` layer, tha
   playerTimeDilated: Attacks.Bullet_GameEffect
   secondaryPlayerAttack: Attacks.Bullet_GameEffect
   secondaryPlayerTimeDilated: Attacks.Bullet_GameEffect
-  NPCAttack = "Attacks.NPCBulletEffect";
-  NPCTimeDilated = "Attacks.NPCBulletProjectile";
+  NPCAttack: Attacks.NPCBulletEffect
+  NPCTimeDilated: Attacks.NPCBulletProjectile
 ```
 The first 4 fields are all usable by the player, once set up with a valid bullet/projectile entry.
 As with the triggerModes, primary refers to gunfire while not aiming and secondary is a potential alternative while aiming (if defined).
