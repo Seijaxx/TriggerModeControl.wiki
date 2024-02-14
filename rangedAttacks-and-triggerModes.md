@@ -16,7 +16,7 @@ The projectile that is gonna be fired from the gun is defined through the `range
 What gets specified there is a single `RangedAttackPackage` which, in turn, contains a tree of possible attacks going down to the specific bullet used and its effects.
 For the purposes of this framework, we'll focus on the `RangedAttack` layer, that contains the references to the different attacks to do in msot cases: 
 ```yaml
-Attacks.StandardHipExplosiveAds
+Attacks.StandardHipExplosiveAds:
   $type: RangedAttack
   playerAttack: Attacks.Bullet_GameEffect
   playerTimeDilated: Attacks.Bullet_GameEffect
