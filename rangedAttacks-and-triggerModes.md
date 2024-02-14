@@ -2,7 +2,7 @@
 ### How you shoot
 In Cyberpunk2077 all firearms have potential access to 2 different fire modes, here called `triggerModes`. 
 They are defined in an array of that name and one is specified as the `primaryTriggerMode`, while the other as the `secondaryTriggerMode`. 
-```
+```yaml
   triggerModes: [ TriggerMode.FullAuto, TriggerMode.SemiAuto]
   primaryTriggerMode: TriggerMode.FullAuto
   secondaryTriggerMode: TriggerMode.SemiAuto 
