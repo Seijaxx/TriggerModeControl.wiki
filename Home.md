@@ -1,4 +1,4 @@
-## `rangedAttacks` and `triggerModes`
+# `rangedAttacks` and `triggerModes`
 If you don't know what those are, or how they work, first read this introduction.
 
 # Using this framework:
