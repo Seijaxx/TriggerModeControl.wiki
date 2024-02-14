@@ -14,7 +14,7 @@ Any weapon with multiple triggermodes can use this, be it like the Osprey (swapp
   tags:
   - !append ManualTriggerSwap
 ```
-Example of use: if your gun is defined as having a fullauto primary trigger shooting standard bullets, and a secondary semiauto trigger shotting explosive bullets, adding this tag to it will result in 4 possible player-selectable behaviours:
+**Example of use:** if your gun is defined as having a fullauto primary trigger shooting standard bullets, and a secondary semiauto trigger shotting explosive bullets, adding this tag to it will result in 4 possible player-selectable behaviours:
 1. fullauto standard hipfire 
 2. fullauto explosive aimedfire
 3. semiauto standard hipfire
@@ -27,4 +27,4 @@ The `TriggerBoundAttacks` tag will tie the attacks to their relative trigger mod
   tags:
   - !append TriggerBoundAttacks
 ```
-Example of use: taking the gun of the previour examples, adding this second tag together with the first will result in the fullauto mode always shooting standard bullets and the semiauto mode always shooting exploding bullets; regardless of if the player was aiming or not when firing them.
+**Example of use:** taking the gun of the previour examples, adding this second tag together with the first will result in the fullauto mode always shooting standard bullets and the semiauto mode always shooting exploding bullets; regardless of if the player was aiming or not when firing them.
