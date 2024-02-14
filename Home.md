@@ -1,5 +1,5 @@
 # `rangedAttacks` and `triggerModes`
-If you don't know what those are, or how they work, first read this introduction.
+If you don't know what those are, or how they work, first read [this](https://github.com/Seijaxx/TriggerModeControl/wiki/rangedAttacks-and-triggerModes) primer.
 
 # Using this framework:
 To add functionalities introduced by Trigger Mode Control to your gun, you'll just have to add the relative/s tag/s to its record.
