@@ -9,7 +9,7 @@ For the sake of brevity, this guide will use TweakXL's yaml syntax for its examp
 ### **> ManualTriggerSwap**
 The `ManualTriggerSwap` tag will prevent the weapon from automatically switching trigger types when changing aiming state, and will instead give manual control of them to the player (through the keybind dedicated to this mod).
 Any weapon with multiple triggermodes can use this, be it like the Osprey (swapping between fullauto and burst) or any Tech weapon swapping between their primary and their charge secondary.
-```
+```yaml
   tags:
   - !append-once ManualTriggerSwap
 ```
@@ -21,7 +21,7 @@ Example of use: if your gun is defined as having a fullauto primary trigger shoo
 
 ### **> TriggerBoundAttacks**
 The `TriggerBoundAttacks` tag will tie the attacks to their relative trigger modes, according to their primary/secondary definitions.
-```
+```yaml
   tags:
   - !append-once TriggerBoundAttacks
 ```
