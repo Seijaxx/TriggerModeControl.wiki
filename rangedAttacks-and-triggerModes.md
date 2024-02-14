@@ -15,7 +15,7 @@ The game enforces a switch between the two modes depending on the player's aimin
 The projectile that is gonna be fired from the gun is defined through the `rangedAttacks` field.
 What gets specified there is a single `RangedAttackPackage` which, in turn, contains a tree of possible attacks going down to the specific bullet used and its effects.
 
-For the purposes of this framework, we'll focus on the `RangedAttack` layer, that contains the references to the different attacks to do in msot cases: 
+For the purposes of this framework, we'll focus on the `RangedAttack` layer, that contains the references to the different attacks to do in most cases: 
 ```yaml
 Attacks.StandardHipExplosiveAds:
   $type: RangedAttack
