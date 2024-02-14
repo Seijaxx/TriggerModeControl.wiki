@@ -27,4 +27,4 @@ The `TriggerBoundAttacks` tag will tie the attacks to their relative trigger mod
   tags:
   - !append TriggerBoundAttacks
 ```
-**Example of use:** taking the gun of the previour examples, adding this second tag together with the first will result in the fullauto mode always shooting standard bullets and the semiauto mode always shooting exploding bullets; regardless of if the player was aiming or not when firing them.
+**Example of use:** taking the gun of the previous examples, adding this second tag together with the first will result in the fullauto mode always shooting standard bullets and the semiauto mode always shooting exploding bullets; regardless of if the player was aiming or not when firing them.
