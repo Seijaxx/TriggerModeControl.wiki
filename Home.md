@@ -11,7 +11,7 @@ The `ManualTriggerSwap` tag will prevent the weapon from automatically switching
 Any weapon with multiple triggermodes can use this, be it like the Osprey (swapping between fullauto and burst) or any Tech weapon swapping between their primary and their charge secondary.
 ```yaml
   tags:
-  - !append-once ManualTriggerSwap
+  - !append ManualTriggerSwap
 ```
 Example of use: if your gun is defined as having a fullauto primary trigger shooting standard bullets, and a secondary semiauto trigger shotting explosive bullets, adding this tag to it will result in 4 possible player-selectable behaviours:
 1. fullauto standard hipfire 
@@ -23,6 +23,6 @@ Example of use: if your gun is defined as having a fullauto primary trigger shoo
 The `TriggerBoundAttacks` tag will tie the attacks to their relative trigger modes, according to their primary/secondary definitions.
 ```yaml
   tags:
-  - !append-once TriggerBoundAttacks
+  - !append TriggerBoundAttacks
 ```
 Example of use: taking the gun of the previour examples, adding this second tag together with the first will result in the fullauto mode always shooting standard bullets and the semiauto mode always shooting exploding bullets; regardless of if the player was aiming or not when firing them.
