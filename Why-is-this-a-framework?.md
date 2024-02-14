@@ -7,5 +7,5 @@ Having multiple modders wrap and replace the same functions, in order to make th
 ## > To micromanage past current technical limitations
 Modders interested in realizing weapons that use these functionalities should pay special attention to two criticalities:
 - **Sounds**: because firing sounds can glitch when firing with a dramatically shorted cycletime than the one of their original gun (ie: turning a gun of a semiauto-only type into fullauto or burst)
-- **StatModifiers**: because some StatModifiers only apply to the secondary firemode, and will continue to do so even when that changes (or doesn't). Some only apply while aiming, a couple are named after "secondary" but they're actually secretly tied to aiming state.
+- **StatModifiers**: because some StatModifiers only apply to the secondary firemode, and will continue to do so even when that changes (or doesn't). Some only apply while aiming, a couple are named after "secondary" but are actually secretly tied to aiming state.
 All of these things can be managed and worked around (ie: using the `audioName` of another gun, tweaking tweak values,...) but require interested modders to adapt existing weapons to this new functions.
