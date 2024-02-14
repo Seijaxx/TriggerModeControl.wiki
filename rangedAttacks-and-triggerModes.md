@@ -4,7 +4,7 @@ In Cyberpunk2077 all firearms have potential access to 2 different fire modes, h
 They are defined in an array of that name and one is specified as the `primaryTriggerMode`, while the other as the `secondaryTriggerMode`. ```
   triggerModes: [ TriggerMode.FullAuto, TriggerMode.SemiAuto]
   primaryTriggerMode: TriggerMode.FullAuto
-  secondaryTriggerMode: TriggerMode.SemiAuto```
+  secondaryTriggerMode: TriggerMode.SemiAuto ```
 Most weapons only use the primary, all tech weapons use a secondary to allow charging the shot.
 The game enforces a switch between the two modes depending on the player's aiming state: `primaryTriggerMode` is the way you shoot while not aiming, `secondaryTriggerMode` is the way you shoot while aiming (if defined).
 
