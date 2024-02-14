@@ -1,5 +1,5 @@
 # `rangedAttacks` and `triggerModes`
-### > How you shoot
+## > How you shoot
 In Cyberpunk2077 all firearms have potential access to 2 different fire modes, here called `triggerModes`. 
 They are defined in an array of that name and one is specified as the `primaryTriggerMode`, while the other as the `secondaryTriggerMode`. 
 ```yaml
@@ -10,7 +10,7 @@ They are defined in an array of that name and one is specified as the `primaryTr
 Most weapons only use the primary, all tech weapons use a secondary to allow charging the shot.
 The game enforces a switch between the two modes depending on the player's aiming state: `primaryTriggerMode` is the way you shoot while not aiming, `secondaryTriggerMode` is the way you shoot while aiming (if defined).
 
-### > What you shoot
+## > What you shoot
 The projectile that is gonna be fired from the gun is defined through the `rangedAttacks` field.
 What gets specified there is a single `RangedAttackPackage` which, in turn, contains a tree of possible attacks going down to the specific bullet used and its effects.
 For the purposes of this framework, we'll focus on the `RangedAttack` layer, that contains the references to the different attacks to do in msot cases: 
