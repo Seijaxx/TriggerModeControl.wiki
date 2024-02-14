@@ -3,6 +3,7 @@
 In Cyberpunk2077 all firearms have potential access to 2 different fire modes, here called `triggerModes`. 
 They are defined in an array of that name and one is specified as the `primaryTriggerMode`, while the other as the `secondaryTriggerMode`. 
 ```yaml
+#Items.NameOfGun
   triggerModes: [ TriggerMode.FullAuto, TriggerMode.SemiAuto]
   primaryTriggerMode: TriggerMode.FullAuto
   secondaryTriggerMode: TriggerMode.SemiAuto 
@@ -15,11 +16,12 @@ The projectile that is gonna be fired from the gun is defined through the `range
 What gets specified there is a single `RangedAttackPackage` which, in turn, contains a tree of possible attacks going down to the specific bullet used and its effects.
 For the purposes of this framework, we'll focus on the `RangedAttack` layer, that contains the references to the different attacks to do in msot cases: 
 ```yaml
+Attacks.StandardHipExplosiveAds
   $type: RangedAttack
   playerAttack: Attacks.Bullet_GameEffect
   playerTimeDilated: Attacks.Bullet_GameEffect
-  secondaryPlayerAttack: Attacks.Bullet_GameEffect
-  secondaryPlayerTimeDilated: Attacks.Bullet_GameEffect
+  secondaryPlayerAttack: Attacks.ExplosiveBulletEffect
+  secondaryPlayerTimeDilated: Attacks.ExplosiveBulletEffect
   NPCAttack: Attacks.NPCBulletEffect
   NPCTimeDilated: Attacks.NPCBulletProjectile
 ```
