@@ -1,7 +1,7 @@
 ## > To lower the barrier of entry to this tech
 Adding this framework as a requirement to their mods, allows modders to refocus on the guns themselves instead of having to delve into redscript classes in order to set something like this up.
 
-## > To avoid the risks (and costs) of of multiple implementations
+## > To avoid the risks (and costs) of multiple implementations
 Having multiple moddders wrap and replace the same functions, in order to make their weapon mods completely standalone would be a nightmare, and in all probability actually make them incompatible between themselves.
 
 ## > To micromanage past current technical limitations
