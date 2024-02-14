@@ -1,4 +1,4 @@
-# `rangedAttacks` and `triggerModes`
+## **>`rangedAttacks` and `triggerModes`**
 If you don't know what those are, or how they work, first read [this](https://github.com/Seijaxx/TriggerModeControl/wiki/rangedAttacks-and-triggerModes) primer.
 
 # Using this framework:
