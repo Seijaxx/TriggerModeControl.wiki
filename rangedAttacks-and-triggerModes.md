@@ -29,6 +29,7 @@ Attacks.StandardHipExplosiveAds:
 ```
 The first 4 fields are all usable by the player, once set up with a valid bullet/projectile entry.
 As with the triggerModes, primary refers to gunfire while not aiming and secondary is a potential alternative while aiming (if defined).
+If you define new attacks, remember to append them in the `attacks` array of the gun.
 
 ### Though this framework, you can uncouple specific guns from the automatic swap between firemodes (that happens on aiming state change) and give the player direct control over how the weapon will shoot, through a dedicated keybind.
 [Here](https://github.com/Seijaxx/TriggerModeControl/wiki) is how
