@@ -23,7 +23,7 @@ Items.Weapon_Record:
 ## **> TriggerBoundAttacks**
 The `TriggerBoundAttacks` tag will tie the attacks to their relative trigger modes, according to their primary/secondary definitions.
 ```yaml
-#Items.NameOfGun
+Items.Weapon_Record:
   tags:
   - !append TriggerBoundAttacks
 ```
