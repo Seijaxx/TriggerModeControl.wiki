@@ -10,7 +10,7 @@ For the sake of brevity, this guide will use TweakXL's yaml syntax for its examp
 The `ManualTriggerSwap` tag will prevent the weapon from automatically switching trigger types when changing aiming state, and will instead give manual control of them to the player (through the keybind dedicated to this mod).
 Any weapon with multiple triggermodes can use this, be it like the Osprey (swapping between fullauto and burst) or any Tech weapon swapping between their primary and their charge secondary.
 ```yaml
-#Items.NameOfGun
+Items.Weapon_Record:
   tags:
   - !append ManualTriggerSwap
 ```
