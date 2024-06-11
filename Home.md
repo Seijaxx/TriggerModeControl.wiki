@@ -21,7 +21,7 @@ The `AimingBoundAttacks` tag will tie the attacks to the current aiming state, r
 Items.Weapon_Record:
   tags:
   - !append ManualTriggerSwap
-  - !append TriggerBoundAttacks
+  - !append AimingBoundAttacks
 ```
 **Example of use:** if your gun is defined as having a fullauto primary trigger shooting standard bullets, and a secondary semiauto trigger shotting explosive bullets, adding this second tag to it will result in 4 possible player-selectable behaviours:
 1. fullauto standard hipfire 
