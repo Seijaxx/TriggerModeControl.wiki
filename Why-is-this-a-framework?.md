@@ -4,9 +4,17 @@ Adding this framework as a requirement to their mods, allows modders to refocus 
 ## > To avoid the risks (and costs) of multiple implementations
 Having multiple modders wrap and replace the same functions, in order to make their weapon mods completely standalone, would be a nightmare... and in all probability actually make them incompatible with each other.
 
-## > To micromanage past current technical limitations
-Modders interested in realizing weapons that use these functionalities should pay special attention to two criticalities:
-- **Sounds**: because firing sounds can glitch when firing with a dramatically shorter cycletime than the one of their original gun (ie: turning a slowfiring semiauto gun into fullauto or burst)
-- **StatModifiers**: because some StatModifiers only apply to the secondary firemode, while others are dedicated to only apply while aiming (or not).
+## > To offer solutions past current technical limitations
+Natively, a couple of weapon stats can be specified as different from primary to secondary firing mode (mainly concerning Burst and Charge). 
+This mod allows for the making of any `ConstatStatModifer` that applies only to the secondary firemode, by using `$base: BaseStats.IsSecondaryDependantStatModifier` instead of `$type: ConstantStatModifier`.
+For example:
+```yaml 
+  - $base: BaseStats.IsSecondaryDependantStatModifier
+    statType: BaseStats.CycleTimeBonus
+    modifierType: Additive
+   value: 2.0
+```
 
-All of these things can be managed and worked around (ie: using the `audioName` of another gun, tweaking tweakdb values,...) but require interested modders to smooth the adaptation of existing weapons to this new functionalities.
+## > Sounds
+Each weapon sound package has different fields for the sounds of the different firemodes, and combinations that aren't natively used aren't natively filled. Whoever starts playing around with different trigger types, eventually finds their prototype going mute or missing a charging sound.
+This framework adds all missing sounds passively, so just having it allows for all combinations for weapons and trigger types and charges and silencers.
