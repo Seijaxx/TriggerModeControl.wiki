@@ -15,7 +15,7 @@ For example:
    value: 2.0
 ```
 
-## > Sounds
+## > To fix Sounds
 Weapon sound packages have different fields for the sounds of the different firemodes, and weapon-trigger combinations that aren't natively used aren't natively filled. 
 Whoever starts playing around with different trigger types, eventually finds their prototype going mute or missing a charging sound. 
 
