@@ -17,5 +17,7 @@ For example:
 
 ## > Sounds
 Weapon sound packages have different fields for the sounds of the different firemodes, and weapon-trigger combinations that aren't natively used aren't natively filled. 
-Whoever starts playing around with different trigger types, eventually finds their prototype going mute or missing a charging sound.
+
+Whoever starts playing around with different trigger types, eventually finds their prototype going mute or missing a charging sound. 
+
 This framework adds all missing sounds passively, so just having it allows for all combinations for weapons and trigger types and charges and silencers.
