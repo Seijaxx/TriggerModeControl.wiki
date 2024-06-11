@@ -14,20 +14,19 @@ Items.Weapon_Record:
   tags:
   - !append ManualTriggerSwap
 ```
-**Example of use:** if your gun is defined as having a fullauto primary trigger shooting standard bullets, and a secondary semiauto trigger shotting explosive bullets, adding this tag to it will result in 4 possible player-selectable behaviours:
-1. fullauto standard hipfire 
-2. fullauto explosive aimedfire
-3. semiauto standard hipfire
-4. semiauto explosive aimedfire
 
-## **> TriggerBoundAttacks**
-The `TriggerBoundAttacks` tag will tie the attacks to their relative trigger modes, according to their primary/secondary definitions.
+## **> AimingBoundAttacks**
+The `AimingBoundAttacks` tag will tie the attacks to the current aiming state, rather than the relative trigger modes.
 ```yaml
 Items.Weapon_Record:
   tags:
   - !append ManualTriggerSwap
   - !append TriggerBoundAttacks
 ```
-**Example of use:** taking the gun of the previous examples, adding this second tag together with the first will result in the fullauto mode always shooting standard bullets and the semiauto mode always shooting exploding bullets; regardless of if the player was aiming or not when firing them.
+**Example of use:** if your gun is defined as having a fullauto primary trigger shooting standard bullets, and a secondary semiauto trigger shotting explosive bullets, adding this second tag to it will result in 4 possible player-selectable behaviours:
+1. fullauto standard hipfire 
+2. fullauto explosive aimedfire
+3. semiauto standard hipfire
+4. semiauto explosive aimedfire
 
 ## **> [Why is this a framework?](https://github.com/Seijaxx/TriggerModeControl/wiki/Why-is-this-a-framework%3F)**
