@@ -6,10 +6,10 @@ Having multiple modders wrap and replace the same functions, in order to make th
 
 ## > To offer solutions past current technical limitations
 Natively, a couple of weapon stats can be specified as different from primary to secondary firing mode (mainly concerning Burst and Charge). 
-This mod allows for the making of any `ConstatStatModifer` that applies only to the secondary firemode, by using `$base: BaseStats.IsSecondaryDependantStatModifier` instead of `$type: ConstantStatModifier`.
+This mod allows for the making of any `ConstatStatModifer` that applies only to the secondary firemode, by using `$base: BaseStats.SecondaryDependantStatModifier` instead of `$type: ConstantStatModifier`.
 For example:
 ```yaml 
-  - $base: BaseStats.IsSecondaryDependantStatModifier
+  - $base: BaseStats.SecondaryDependantStatModifier
     statType: BaseStats.CycleTimeBonus
     modifierType: Additive
    value: 2.0
