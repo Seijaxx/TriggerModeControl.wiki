@@ -19,11 +19,6 @@ The weapon won't start reloading automatically once the last shot in the magazin
 
 Either manual reload or trying to fire the empty weapon again, is needed.
 
-## **> ProtectedAttackPackage**
-The attack package of the weapon will no longer be overwritten by `OverrideRangedAttackPackageEffector`.
-
-(most egregious offender is the Firecracker PL mod, that would remove your custom bullets on application)
-
 ## **> ForceAuto**
 To make your firemode keep firing as long as trigger is held (regardless of it actually being TriggerMode.FullAuto) add the `ForceAutoPrimary` and/or `ForceAutoSecondary` tag/s to the record of the weapon in question: 
 ```yaml
@@ -36,6 +31,12 @@ Items.Weapon_Record:
 
 ## **> RemoveAuto**
 `RemoveAutoPrimary` and `RemoveAutoSecondary` tag/s can be similarly used to have automatic fire behave like semiauto, on the specified triggermode.
+
+
+## **> ProtectedAttackPackage**
+The attack package of the weapon will no longer be overwritten by `OverrideRangedAttackPackageEffector`.
+
+(most egregious offender is the Firecracker PL mod, that would remove your custom bullets on application)
 
 ## **> AimingBoundAttacks**
 The `AimingBoundAttacks` tag will tie the attacks to the current aiming state, rather than the relative trigger modes.
