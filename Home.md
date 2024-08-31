@@ -2,7 +2,7 @@
 If you don't know what those are, or how they work, first read [this](https://github.com/Seijaxx/TriggerModeControl/wiki/rangedAttacks-and-triggerModes) primer.
 
 # Using this framework:
-To add functionalities introduced by Trigger Mode Control to your gun, you'll just have to add the relative tag/s to its record.
+To add functionalities introduced by Trigger Mode Control to your gun, you'll only have to add the relative tag/s to its record.
 This can be done by any viable means, meaning mainly TweakXL or Cyber Engine Tweaks. 
 For the sake of brevity, this guide will use TweakXL's yaml syntax for its examples.
 
