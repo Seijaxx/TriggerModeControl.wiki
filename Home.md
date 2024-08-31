@@ -27,7 +27,7 @@ Items.Weapon_Record:
     - !append ForceAutoPrimary
     - !append ForceAutoSecondary
 ```
-(can be used to produce auto-chaining Bursts and Charges, implement FullAuto out of a SemiAuto when FullAuto recoil would glitch,... )
+(can be used to produce auto-chaining Bursts and Charges, implement FullAuto out of a SemiAuto/Burst when FullAuto recoil would glitch,... )
 
 ## **> RemoveAuto**
 `RemoveAutoPrimary` and `RemoveAutoSecondary` tag/s can be similarly used to have automatic fire behave like semiauto, on the specified triggermode.
