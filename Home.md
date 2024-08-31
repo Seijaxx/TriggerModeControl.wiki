@@ -27,6 +27,7 @@ Attack package of the weapon will no longer be overwritten by `OverrideRangedAtt
 ## **> ForceAuto**
 To make your firemode keep firing as long as trigger is held (regardless of it actually being TriggerMode.FullAuto) add the `ForceAutoPrimary` and/or `ForceAutoSecondary` tag/s to the record of the weapon in question: 
 ```yaml
+Items.Weapon_Record:
   tags:
     - !append ForceAutoPrimary
     - !append ForceAutoSecondary
