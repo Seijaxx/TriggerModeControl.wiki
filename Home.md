@@ -16,10 +16,12 @@ Items.Weapon_Record:
 ```
 ## **> NoAutomaticReload**
 Weapon won't start reloading automatically once the last shot in the magazine is fired.
-Either manual reload or trying to fire again, is needed.
+
+Either manual reload or trying to fire the empty weapon again, is needed.
 
 ## **> ProtectedAttackPackage**
 Attack package of the weapon will no longer be overwritten by `OverrideRangedAttackPackageEffector`.
+
 (most egregious offender is the Firecracker PL mod, that would remove your custom bullets on application)
 
 ## **> ForceAuto**
