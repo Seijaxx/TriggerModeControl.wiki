@@ -12,7 +12,7 @@ For example:
   - $base: BaseStats.SecondaryDependantStatModifier
     statType: BaseStats.CycleTimeBonus
     modifierType: Additive
-   value: 2.0
+    value: 2.0
 ```
 Recoil animations can be problematic too, due to the way they're separated by firing mode by the game. You might have to apply a workaround to avoid seeing exaggerated recoil animations (use a ForceAuto/RemoveAuto tag from this mod, setting up a single-shot burst,... )
 
