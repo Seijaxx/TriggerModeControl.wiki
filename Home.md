@@ -34,6 +34,9 @@ Items.Weapon_Record:
 ```
 (can be used to produce auto-chaining Bursts and Charges, implement FullAuto out of a SemiAuto when FullAuto recoil would glitch,...)
 
+## **> RemoveAuto**
+`RemoveAutoPrimary` and `RemoveAutoSecondary` tag/s can be similarly used to have automatic fire behave like semiauto, on the specified triggermode.
+
 ## **> AimingBoundAttacks**
 The `AimingBoundAttacks` tag will tie the attacks to the current aiming state, rather than the relative trigger modes.
 ```yaml
