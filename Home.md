@@ -23,10 +23,11 @@ Attack package of the weapon will no longer be overwritten by `OverrideRangedAtt
 (most egregious offender is the Firecracker PL mod, that would remove your custom bullets on application)
 
 ## **> ForceAuto**
-To make your firemode keep firing as long as trigger is held (regardless of it actually being TriggerMode.FullAuto) add the `ForceAutoPrimary` and/or `ForceAutoSecondary` tag/s to the record of the weapon in question: ```yaml
-tags:
-- !append ForceAutoPrimary
-- !append ForceAutoSecondary
+To make your firemode keep firing as long as trigger is held (regardless of it actually being TriggerMode.FullAuto) add the `ForceAutoPrimary` and/or `ForceAutoSecondary` tag/s to the record of the weapon in question: 
+```yaml
+  tags:
+    - !append ForceAutoPrimary
+    - !append ForceAutoSecondary
 ```(can be used to produce auto-chaining Bursts and Charges, implement FullAuto out of a SemiAuto when FullAuto recoil would glitch,...)
 
 ## **> AimingBoundAttacks**
