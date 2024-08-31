@@ -14,7 +14,7 @@ For example:
     modifierType: Additive
    value: 2.0
 ```
-Recoil animations can be problematic too, due to the way they're separated by firing mode by the game. You might have to apply a workaround to avoid seeing exaggerated recoil animations (use a ForceAuto/RemoveAuto tag from this mod, setting up a single-shot burst,...)
+Recoil animations can be problematic too, due to the way they're separated by firing mode by the game. You might have to apply a workaround to avoid seeing exaggerated recoil animations (use a ForceAuto/RemoveAuto tag from this mod, setting up a single-shot burst,... )
 
 ## > To fix Sounds
 Weapon sound packages have different fields for the sounds of the different firemodes, and weapon-trigger combinations that aren't natively used aren't natively filled. 
