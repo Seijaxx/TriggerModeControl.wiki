@@ -14,6 +14,20 @@ Items.Weapon_Record:
   tags:
     - !append ManualTriggerSwap
 ```
+## **> NoAutomaticReload**
+Weapon won't start reloading automatically once the last shot in the magazine is fired.
+Either manual reload or trying to fire again, is needed.
+
+## **> ProtectedAttackPackage**
+Attack package of the weapon will no longer be overwritten by `OverrideRangedAttackPackageEffector`.
+(most egregious offender is the Firecracker PL mod, that would remove your custom bullets on application)
+
+## **> ForceAuto**
+To make your firemode keep firing as long as trigger is held (regardless of it actually being TriggerMode.FullAuto) add the `ForceAutoPrimary` and/or `ForceAutoSecondary` tag/s to the record of the weapon in question: ```yaml
+tags:
+- !append ForceAutoPrimary
+- !append ForceAutoSecondary
+```(can be used to produce auto-chaining Bursts and Charges, implement FullAuto out of a SemiAuto when FullAuto recoil would glitch,...)
 
 ## **> AimingBoundAttacks**
 The `AimingBoundAttacks` tag will tie the attacks to the current aiming state, rather than the relative trigger modes.
@@ -29,4 +43,4 @@ Items.Weapon_Record:
 3. semiauto standard hipfire
 4. semiauto explosive aimedfire
 
-## **> [Why is this a framework?](https://github.com/Seijaxx/TriggerModeControl/wiki/Why-is-this-a-framework%3F)**
+# **[Why is this a framework?](https://github.com/Seijaxx/TriggerModeControl/wiki/Why-is-this-a-framework%3F)**
