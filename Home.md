@@ -28,7 +28,8 @@ To make your firemode keep firing as long as trigger is held (regardless of it a
   tags:
     - !append ForceAutoPrimary
     - !append ForceAutoSecondary
-```(can be used to produce auto-chaining Bursts and Charges, implement FullAuto out of a SemiAuto when FullAuto recoil would glitch,...)
+```
+(can be used to produce auto-chaining Bursts and Charges, implement FullAuto out of a SemiAuto when FullAuto recoil would glitch,...)
 
 ## **> AimingBoundAttacks**
 The `AimingBoundAttacks` tag will tie the attacks to the current aiming state, rather than the relative trigger modes.
