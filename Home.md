@@ -32,6 +32,7 @@ Items.Weapon_Record:
 ## **> RemoveAuto**
 `RemoveAutoPrimary` and `RemoveAutoSecondary` tag/s can be similarly used to have automatic fire behave like semiauto, on the specified triggermode.
 
+(opposite workaround for recoil animations)
 
 ## **> ProtectedAttackPackage**
 The attack package of the weapon will no longer be overwritten by `OverrideRangedAttackPackageEffector`.
