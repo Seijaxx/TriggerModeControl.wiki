@@ -30,7 +30,7 @@ Items.Weapon_Record:
 (can be used to produce auto-chaining Bursts and Charges, implement FullAuto out of a SemiAuto/Burst when FullAuto recoil would glitch,... )
 
 ## **> RemoveAuto**
-`RemoveAutoPrimary` and `RemoveAutoSecondary` tag/s can be similarly used to have automatic fire behave like semiauto, on the specified triggermode.
+`RemoveAutoPrimary` and `RemoveAutoSecondary` tag/s can be similarly used to have FullAuto behave like SemiAuto, on the specified triggermode.
 
 (opposite workaround for recoil animations)
 
