@@ -14,11 +14,6 @@ Items.Weapon_Record:
   tags:
     - !append ManualTriggerSwap
 ```
-## **> NoAutomaticReload**
-The weapon won't start reloading automatically once the last shot in the magazine is fired.
-
-Either manual reload or trying to fire the empty weapon again, is needed.
-
 ## **> ForceAuto**
 To make your firemode keep firing as long as trigger is held (regardless of it actually being TriggerMode.FullAuto) add the `ForceAutoPrimary` and/or `ForceAutoSecondary` tag/s to the record of the weapon in question: 
 ```yaml
@@ -33,6 +28,11 @@ Items.Weapon_Record:
 `RemoveAutoPrimary` and `RemoveAutoSecondary` tag/s can be similarly used to have FullAuto behave like SemiAuto, on the specified triggermode.
 
 (opposite workaround for recoil animations)
+
+## **> NoAutomaticReload**
+The weapon won't start reloading automatically once the last shot in the magazine is fired.
+
+Either manual reload or trying to fire the empty weapon again, is needed.
 
 ## **> ProtectedAttackPackage**
 The attack package of the weapon will no longer be overwritten by `OverrideRangedAttackPackageEffector`.
