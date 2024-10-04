@@ -22,7 +22,8 @@ Items.Weapon_Record:
     - !append ForceAutoPrimary
     - !append ForceAutoSecondary
 ```
-(can be used to produce auto-chaining Bursts and Charges, implement FullAuto out of a SemiAuto/Burst when FullAuto recoil would glitch,... )
+> [!TIP]
+> Can be used to avoid recoil animation glitches (by implementing a FullAuto out of a `TriggerMode.SemiAuto`/`Burst`/`Charge`), as well as produce new firining modes (auto-chaining Bursts and Charges,... ) 
 
 ## **> RemoveAuto**
 `RemoveAutoPrimary` and `RemoveAutoSecondary` tag/s can be similarly used to have FullAuto behave like SemiAuto, on the specified triggermode.
@@ -36,8 +37,19 @@ Either manual reload or trying to fire the empty weapon again, is needed.
 
 ## **> ProtectedAttackPackage**
 The attack package of the weapon will no longer be overwritten by `OverrideRangedAttackPackageEffector`.
-
 (most egregious offender is the Firecracker PL mod, that would remove your custom bullets on application)
+
+## **> PartialChargeDecay**
+The weapon will allow firing (and recharging the shot) even while the there's still charge remaining. 
+For slow-discharging weapons like the Quasar
+
+## **> ForceInstantDischarge**
+The weapon will be forced to flush all remaining charge after the first bullet shot. 
+> [!NOTE]  
+> On weapons that also have the `ManualTriggerSwap` tag, `ForceInstantDischarge` will only apply to primary trigger and `ForceInstantDischargeSecondary` will only apply to secondary trigger
+
+> [!WARNING]  
+> Weapons like the Quasar normally have slow draining charge in order to have multiple shots benefit from the charge bonuses. Using this makes only the first bullet of the series be charged. 
 
 ## **> AimingBoundAttacks**
 The `AimingBoundAttacks` tag will tie the attacks to the current aiming state, rather than the relative trigger modes.
