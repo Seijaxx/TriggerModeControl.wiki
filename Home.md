@@ -41,7 +41,8 @@ The attack package of the weapon will no longer be overwritten by `OverrideRange
 
 ## **> PartialChargeDecay**
 The weapon will allow firing (and recharging the shot) even while the there's still charge remaining. 
-For slow-discharging weapons like the Quasar
+
+(for slow-discharging weapons like the Quasar)
 
 ## **> ForceInstantDischarge**
 The weapon will be forced to flush all remaining charge after the first bullet shot. 
