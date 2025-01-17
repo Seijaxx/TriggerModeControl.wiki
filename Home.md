@@ -37,20 +37,26 @@ Either manual reload or trying to fire the empty weapon again, is needed.
 
 ## **> ProtectedAttackPackage**
 The attack package of the weapon will no longer be overwritten by `OverrideRangedAttackPackageEffector`.
+
 (most egregious offender is the Firecracker PL mod, that would remove your custom bullets on application)
 
-## **> PartialChargeDecay**
+## **> ResetChargeOnSwap**
+The weapon will lose all current charge immediately on the changing of attack mode.
+
+(useful when you're implementing different `BaseStats.ChargeMinValueBonus` values across triggers)
+
+## **> GradualChargeDecay**
+The weapon will lose charge gradually (if still quickly) after a charged shot, instead of emptying it immediately. 
+
+## **> PartialChargeFire**
 The weapon will allow firing (and recharging the shot) even while the there's still charge remaining. 
 
-(for slow-discharging weapons like the Quasar)
-
 ## **> ForceInstantDischarge**
-The weapon will be forced to flush all remaining charge after the first bullet shot. 
-> [!NOTE]  
-> On weapons that also have the `ManualTriggerSwap` tag, `ForceInstantDischarge` will only apply to primary trigger and `ForceInstantDischargeSecondary` will only apply to secondary trigger
+`ForceInstantDischargePrimary` and `ForceInstantDischargeSecondary` tags.
 
+The weapon will be forced to flush all remaining charge after the first bullet shot with the mentioned attack mode. 
 > [!WARNING]  
-> Weapons like the Quasar normally have slow draining charge in order to have multiple shots benefit from the charge bonuses. Using this makes only the first bullet of the series be charged. 
+> Weapons like the Quasar normally possess slow draining charge in order to have multiple shots benefit from the charge bonuses. Using this makes only the first bullet of the series be charged. 
 
 ## **> AimingBoundAttacks**
 The `AimingBoundAttacks` tag will tie the attacks to the current aiming state, rather than the relative trigger modes.
