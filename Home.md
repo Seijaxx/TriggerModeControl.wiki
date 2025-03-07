@@ -35,7 +35,7 @@ The weapon won't start reloading automatically once the last shot in the magazin
 
 Either manual reload or trying to fire the empty weapon again, is needed.
 
-## **> NoAutomaticReload**
+## **> UnslowableCharge**
 Weapons with
 ```yaml
 Items.Weapon_Record:
