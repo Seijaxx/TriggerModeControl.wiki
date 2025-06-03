@@ -33,7 +33,7 @@ Items.Weapon_Record:
 ## **> InstantCharge**
 `InstantChargePrimary` and `InstantChargeSecondary` tag/s will similarly make Charge behave like SemiAuto, on the specified triggermode.
 > [!WARNING]  
-> The shots will be fully charged instantly, so if you're only using this to workaround the recoil animations, you should take care to also multiply by 0 stats like `CanControlFullyChargedWeapon`, `ChargeMultiplier` and `ChargeFullMultiplier`. 
+> The shots will be fully charged instantly, so if you're only using this to workaround the recoil animations, you might want to also multiply by 0 stats like `CanControlFullyChargedWeapon`, `ChargeMultiplier` and `ChargeFullMultiplier`. 
 
 ## **> NoAutomaticReload**
 The weapon won't start reloading automatically once the last shot in the magazine is fired.
