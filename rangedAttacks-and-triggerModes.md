@@ -12,6 +12,13 @@ Most weapons only use the primary, all Tech weapons use a secondary to allow cha
 
 The game enforces a switch between the two modes depending on the player's aiming state: `primaryTriggerMode` is the way you shoot while not aiming, `secondaryTriggerMode` is the way you shoot while aiming (if defined).
 
+> [!WARNING]
+> You may find that a specific combination of weapon and `TriggerMode` causes extreme recoil animations. 
+> 
+> In such cases, you can work around the problem by only simulating the `TriggerMode` you wish to accomplish.
+> 
+> Examples of this would be setting a `TriggerMode.Burst` to only shoot a single bullet in the sequence, or employing [tag resources](https://github.com/Seijaxx/TriggerModeControl/wiki#-forceauto) introduced by this framework.
+
 ## > What you shoot
 The projectile that is gonna be fired from the gun is defined through the `rangedAttacks` field.
 What gets specified there is a single `RangedAttackPackage` which, in turn, contains a tree of possible attacks going down to the specific bullet used and its effects.
