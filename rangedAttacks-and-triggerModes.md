@@ -10,7 +10,9 @@ Items.Weapon_Record:
 ```
 Most weapons only use the primary, all Tech weapons use a secondary to allow charging the shot.
 
-The game enforces a switch between the two modes depending on the player's aiming state: `primaryTriggerMode` is the way you shoot while not aiming, `secondaryTriggerMode` is the way you shoot while aiming (if defined).
+The game enforces a switch between the two modes depending on the player's aiming state:
+* `primaryTriggerMode` is the way you shoot while not aiming
+* `secondaryTriggerMode` is the way you shoot while aiming (if defined)
 
 > [!WARNING]
 > You may find that a specific combination of weapon and `TriggerMode` causes extreme recoil animations. 
